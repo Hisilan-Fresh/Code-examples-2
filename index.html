@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/index-css.css">
+
+    <!-- JS -->
+    <script src="./js/index-js.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    
+
+
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <div class="nazvanie-saita-menu">
+                <img class="navbar__logo-img" src="./images/logo2.png" alt="Altermind">
+                <h1> БРАВИА </h1>
+            </div>
+
+
+            <ul class="menu">
+
+                <li class="rezdel-menu">
+                    <a href="#" id="about">
+                        О компании
+                    </a>
+
+                    <ul class="vypadayushcheye-menu">
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                История
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Миссия и ценности
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Команда
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                         <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Сертификаты и лицензии
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                         <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Партнёры
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                         
+                    </ul>
+
+                </li>
+                <!-- ------------------------------------------------------------------ -->
+                <li class="rezdel-menu">
+                    <a href="#" id="services">
+                        Услуги
+                    </a>
+
+                    <ul class="vypadayushcheye-menu">
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Металлообработка
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Токарные работы
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Фрезерные работы
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                         <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Сварка и сборка
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                         <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Резка металла (лазерная, плазменная, гидроабразивная)
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                         <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Проектирование и чертежи
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                    </ul>
+
+                </li>
+                <!-- ------------------------------------------------------------------ -->
+                <li class="rezdel-menu">
+                    <a href="#">
+                        Технологии
+                    </a>
+
+                    <ul class="vypadayushcheye-menu">
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Станочный парк
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                ЧПУ-оборудование
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Инновации в обработке металлов
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                         <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Контроль качества
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                    </ul>
+
+                </li>
+                <!-- ------------------------------------------------------------------ -->
+                <li class="rezdel-menu">
+                    <a href="#">
+                        Производство
+                    </a>
+
+                    <ul class="vypadayushcheye-menu">
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Галерея цехов
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Проекты и примеры изделий
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                        <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Материалы (сталь, алюминий, титан и др.)
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                         <li class="razdel-vypadayushcheye-menu">
+                            <a href="#">
+                                Логистика и поставки
+                            </a>
+                        </li>
+                        <!-- ==================== -->
+                    </ul>
+
+                </li>
+                <!-- ------------------------------------------------------------------ -->
+                <li class="rezdel-menu">
+                    <a href="#contacts">
+                        Контакты
+                    </a>
+                </li>
+            </ul>
+
+
+            <div class="panel-user">
+                 <ul class="icon-panel">
+
+                     <li class="icon-setting">
+                         <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a> <!-- поиск -->
+                     </li>
+
+                     <li class="icon-setting">
+                         <a href="#"><i class="fa-solid fa-user"></i></a> <!-- профиль -->
+                     </li>
+
+                     <li class="icon-setting">
+                         <a href="#"><i class="fa-solid fa-cart-shopping"></i></a> <!-- корзина -->
+                     </li>
+
+                 </ul>
+             </div>
+        </div>
+
+
+
+
+      
+        <div class="down-bar">
+            <div class="down-bar-mask"></div>
+            <picture>
+                <source media="(min-width: 2560px)" srcset="./images/bg-3840.jpg">
+                <source media="(min-width: 1920px)" srcset="./images/bg-2560.jpg">
+                <img src="./images/bg-1920.jpg" alt="Фон шапки">
+            </picture>
+
+            <!-- Лицо сайта -->
+          <div class="intro-wrapper">
+
+            
+
+            <div class="company-intro">
+                
+                <img class="company-intro-logo" src="./images/logo2.png" alt="Altermind">
+               
+                <h1>
+                    БРАВИА
+                </h1>
+                <p>
+                    Завод по электроэрозионной резке
+                </p>
+            </div>
+
+
+            <!-- форма отправки -->
+
+            <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+            <script>
+                (function () {
+                    emailjs.init("V8RbUN3OIoWiuTbak");
+                })();
+            </script>
+
+            <section class="contact-section">
+                <form id="contact-form">
+                    <div class="form-row">
+                        <input type="text" name="user_name" placeholder="Ваше имя" required />
+                        <input type="email" name="user_email" placeholder="E-mail" required />
+                        <input type="tel" name="user_phone" placeholder="Номер телефона" required />
+                    </div>
+                    <button type="submit">Оставить заявку</button>
+                </form>
+            </section>
+
+          </div>
+
+          <div class="intro-wrapper-bottom">
+
+          </div>
+
+         </div>
+       
+    </header>
+
+    <!-- Карточки -->
+
+   
+
+    <div class="osnova-cartochki">
+         <div class="services-title">
+             <h2>Какие услуги мы предоставляем</h2>
+         </div>
+
+         <div class="cards-container">
+
+             <ul>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Токарно-фрезерные работы по металлу
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 1
+                             </h3>
+                             <p>
+                                 Высокоточная обработка деталей любой сложности с использованием токарных и фрезерных станков.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Электроэрозионная резка металла
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 2
+                             </h3>
+                             <p>
+                                 Точная вырезка деталей из проводящих материалов без механического воздействия.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Формообразование металла методом электроэрозии
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 3
+                             </h3>
+                             <p>
+                                 Создание сложных форм и контуров за счет электрических разрядов.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Резка металла методом электроэрозии
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 4
+                             </h3>
+                             <p>
+                                 Альтернатива механической резке — идеально подходит для твердых и хрупких материалов.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             </ul>
+         <!-- ========================================================================= -->
+             <ul>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Обработка металла (Электроэрозионная)
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 5
+                             </h3>
+                             <p>
+                                 Применяется для деталей из закаленных сплавов, где обычная обработка невозможна.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Зубофрезерная обработка
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 6
+                             </h3>
+                             <p>
+                                 Изготовление и восстановление зубчатых колес, шестерен и других зубчатых деталей.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Металл любой сложности — резка электроэрозией
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 7
+                             </h3>
+                             <p>
+                                 Позволяет работать с деталями сложной геометрии, обеспечивая идеальную точность.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Шлифовка и доводка деталей
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 8
+                             </h3>
+                             <p>
+                                 Финишная обработка поверхности для достижения высокой точности и качества.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             </ul>
+         <!-- ========================================================================= -->
+             <ul>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Сварка металлоконструкций
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 9
+                             </h3>
+                             <p>
+                                 Сварочные работы любой сложности — от мелких деталей до крупных узлов.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Изготовление пресс-форм и штампов
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 10
+                             </h3>
+                             <p>
+                                 Проектирование и производство пресс-форм для серийного выпуска изделий.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Обработка отверстий (расточка, сверление)
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 11
+                             </h3>
+                             <p>
+                                 Высокоточная обработка отверстий в деталях из любых металлов.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+             <!------------------------------------------------------->
+                 <li>
+  
+                     <a href="#" class="normal">
+                         <span class="front-text">
+                             Полировка и финишная обработка металла
+                         </span>
+                     </a>
+  
+                     <div class="info" style="background-image: url('stanok1.jpg');">
+                         <div class="info-content">
+                             <h3>
+                                 Станок 12
+                             </h3>
+                             <p>
+                                 Придание деталям идеальной поверхности, удаление неровностей и заусенцев.
+                            </p>
+                         </div>
+                     </div>
+
+                 </li>
+
+             </ul>
+            <!-- ========================================================================= -->
+         </div>
+
+         </div>
+
+
+         
+
+
+    <div class="seredina">
+
+         <section class="magnetic-section">
+             <canvas id="bg">
+             </canvas>
+             <div class="glow" aria-hidden="true">
+             </div>
+
+             <div class="company-features">
+                 <div class="feature">🏭 Почему стоит выбрать именно нас?</div>
+                 <div class="feature">⚡ Потому что мы объединяем точность, скорость и ответственность</div>
+                 <div class="feature">👷‍♂️ Наша команда не просто выполняет электроэрозионную резку, а берёт на себя</div>
+                 <div class="feature">🌍 Работаем по всей России</div>
+                 <div class="feature">📈 Современное оборудование</div>
+             </div>
+         </section>
+
+
+         <div class="contacts hero-like" id="contacts">
+  <h2 class="hero-title">Контакты</h2>
+  
+  <div class="contacts-wrapper">
+
+    <!-- Левая часть: инфо -->
+    <div class="contact-info">
+      <p><strong>Телефон:</strong> <a href="tel:+79211429422">+7 (964) 664-66-46</a></p>
+      <p><strong>Email:</strong> <a href="mailto:info@dozermetal.ru">bravia@email.ru</a></p>
+      <p><strong>Адрес:</strong> <a> Вологда, ул Залинейная, д. 22, офис 1</a></p>
+      <div class="socials">
+        <a href="#"><img src="vk-icon.svg" alt="VK"></a>
+        <a href="#"><img src="wa-icon.svg" alt="WhatsApp"></a>
+        <a href="#"><img src="tg-icon.svg" alt="Telegram"></a>
+      </div>
+    </div>
+
+    <!-- Правая часть: форма -->
+    <div class="contact-form">
+      <form id="contact-form-2">
+        <input type="text" name="user_name" placeholder="Ваше имя" required />
+        <input type="email" name="user_email" placeholder="E-mail" required />
+        <input type="tel" name="user_phone" placeholder="Номер телефона" required />
+        <textarea name="user_message" placeholder="Сообщение"></textarea>
+        <button type="submit">Оставить заявку</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Карта -->
+  <div class="map-container">
+    <iframe 
+      src="https://yandex.ru/map-widget/v1/?um=constructor%3Af859fdb5d43b0e836e7956106de25d8c589805829334cccf349aa27eb817bfa3&amp;source=constructor"
+      frameborder="0">
+    </iframe>
+  </div>
+</div>
+
+     </div>
+
+
+
+
+
+
+
+
+    <!-- Анимация загрузки ()-->
+
+    <div id="preloader">
+  <div class="gears">
+    <div class="gear gear1">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+        <path d="M94.43 58.56a42 42 0 000-17.12l-10.2-2.35a33.94 33.94 0 00-3.68-8.87l5.97-8.47a42 42 0 00-12.1-12.1l-8.47 5.97a33.94 33.94 0 00-8.87-3.68l-2.35-10.2a42 42 0 00-17.12 0l-2.35 10.2a33.94 33.94 0 00-8.87 3.68l-8.47-5.97a42 42 0 00-12.1 12.1l5.97 8.47a33.94 33.94 0 00-3.68 8.87l-10.2 2.35a42 42 0 000 17.12l10.2 2.35a33.94 33.94 0 003.68 8.87l-5.97 8.47a42 42 0 0012.1 12.1l8.47-5.97a33.94 33.94 0 008.87 3.68l2.35 10.2a42 42 0 0017.12 0l2.35-10.2a33.94 33.94 0 008.87-3.68l8.47 5.97a42 42 0 0012.1-12.1l-5.97-8.47a33.94 33.94 0 003.68-8.87l10.2-2.35zM50 67a17 17 0 1117-17 17 17 0 01-17 17z"/>
+      </svg>
+    </div>
+
+    <div class="gear gear2">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+        <path d="M94.43 58.56a42 42 0 000-17.12l-10.2-2.35a33.94 33.94 0 00-3.68-8.87l5.97-8.47a42 42 0 00-12.1-12.1l-8.47 5.97a33.94 33.94 0 00-8.87-3.68l-2.35-10.2a42 42 0 00-17.12 0l-2.35 10.2a33.94 33.94 0 00-8.87 3.68l-8.47-5.97a42 42 0 00-12.1 12.1l5.97 8.47a33.94 33.94 0 00-3.68 8.87l-10.2 2.35a42 42 0 000 17.12l10.2 2.35a33.94 33.94 0 003.68 8.87l-5.97 8.47a42 42 0 0012.1 12.1l8.47-5.97a33.94 33.94 0 008.87 3.68l2.35 10.2a42 42 0 0017.12 0l2.35-10.2a33.94 33.94 0 008.87-3.68l8.47 5.97a42 42 0 0012.1-12.1l-5.97-8.47a33.94 33.94 0 003.68-8.87l10.2-2.35zM50 67a17 17 0 1117-17 17 17 0 01-17 17z"/>
+      </svg>
+    </div>
+
+    <div class="gear gear3">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+        <path d="M94.43 58.56a42 42 0 000-17.12l-10.2-2.35a33.94 33.94 0 00-3.68-8.87l5.97-8.47a42 42 0 00-12.1-12.1l-8.47 5.97a33.94 33.94 0 00-8.87-3.68l-2.35-10.2a42 42 0 00-17.12 0l-2.35 10.2a33.94 33.94 0 00-8.87 3.68l-8.47-5.97a42 42 0 00-12.1 12.1l5.97 8.47a33.94 33.94 0 00-3.68 8.87l-10.2 2.35a42 42 0 000 17.12l10.2 2.35a33.94 33.94 0 003.68 8.87l-5.97 8.47a42 42 0 0012.1 12.1l8.47-5.97a33.94 33.94 0 008.87 3.68l2.35 10.2a42 42 0 0017.12 0l2.35-10.2a33.94 33.94 0 008.87-3.68l8.47 5.97a42 42 0 0012.1-12.1l-5.97-8.47a33.94 33.94 0 003.68-8.87l10.2-2.35zM50 67a17 17 0 1117-17 17 17 0 01-17 17z"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+    <footer class="site-footer">
+         <div class="footer-container">
+    
+             <!-- Левая часть -->
+             <div class="footer-brand">
+                 <img src="./images/logo2.png" alt="Логотип" class="footer-logo">
+                 <p>Инновации и технологии для вашего бизнеса</p>
+             </div>
+
+             <!-- Навигация -->
+             <nav class="footer-nav">
+                 <ul>
+                     <li><a href="#about">О нас</a></li>
+                     <li><a href="#services">Услуги</a></li>
+                     <li><a href="#contacts">Контакты</a></li>
+                 </ul>
+             </nav>
+
+             <!-- Контакты -->
+             <div class="footer-contacts">
+                 <p>📍 Вологда, ул Залинейная, д. 22, офис 1</p>
+                 <p>📞 <a href="tel:+79646646646">+7 (964) 664-66-46</a></p>
+                 <p>✉️ <a href="mailto:bravia@email.ru">bravia@email.ru</a></p>
+
+                 <div class="footer-socials">
+                     <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                     <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                     <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                 </div>
+             </div>
+
+         </div>
+
+         <!-- Нижняя линия -->
+         <div class="footer-bottom">
+             <p>© 2025 OOO "BRAVIA". Все права защищены.</p>
+         </div>
+     </footer>
+
+    
+
+
+</body>
+ы
+</html>
